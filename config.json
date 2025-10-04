@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "default_output_dir": "repositories",
+    "default_readme_file": "README.md",
+    "clone_timeout": 300,
+    "delay_between_clones": 1,
+    "max_concurrent_clones": 3
+  },
+  "filters": {
+    "exclude_categories": [],
+    "include_categories": [],
+    "exclude_languages": [],
+    "include_languages": [],
+    "min_repo_size": 0,
+    "max_repo_size": 100000000
+  },
+  "output": {
+    "generate_report": true,
+    "report_format": "json",
+    "include_stats": true,
+    "include_file_list": false
+  },
+  "github": {
+    "api_token": "",
+    "rate_limit_delay": 1,
+    "use_ssh": false
+  }
+}
